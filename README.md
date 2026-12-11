@@ -23,9 +23,11 @@
 
 ## 👋 Sobre mim
 
-🔭 **Analista e Desenvolvedor de Sistemas** e **Técnico em Informática para Internet**, atuando como desenvolvedor web no **TRE-RN** e graduando em **Bacharelado em Tecnologia da Informação** na UFRN.
+**Analista e Desenvolvedor de Sistemas** e **Técnico em Informática para Internet**, atuando como desenvolvedor web no **TRE-RN** enquanto curso o **Bacharelado em Tecnologia da Informação** na UFRN.
 
-🧠 Também sou **Psicólogo** (com ênfase em Neuropsicologia), o que me permite unir comportamento humano, usabilidade e engenharia de software. Trabalho na interseção entre **desenvolvimento, infraestrutura e IA**, com interesse em **cibersegurança**, **interfaces cérebro-máquina** e **IoT**.
+> 🧠 *Também sou **Psicólogo** (ênfase em Neuropsicologia) — uma base que me permite projetar sistemas pensando tanto na arquitetura técnica quanto na experiência e no comportamento humano.*
+
+Hoje atuo na interseção entre **desenvolvimento, infraestrutura e IA**, explorando soluções com **cibersegurança**, **interfaces cérebro-máquina** e **IoT**.
 
 ## 🎯 Áreas de foco
 
