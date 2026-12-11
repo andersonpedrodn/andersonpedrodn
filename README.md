@@ -59,6 +59,7 @@ Hoje atuo na interseção entre **desenvolvimento, infraestrutura e IA**, explor
 
 ```text
 ├── 🟡 [Cursando]  Bacharelado em Tecnologia da Informação (BTI) — IMD/UFRN
+├── 🔴 [Trancado]  Pós-graduação em Engenharia de Software
 ├── 🟢 [Concluído] Tecnólogo em Análise e Desenvolvimento de Sistemas — Estácio
 ├── 🟢 [Concluído] Técnico em Informática para Internet — IMD/UFRN
 └── 🟢 [Concluído] Bacharelado em Psicologia (Ênfase em Neuropsicologia) — UnP
