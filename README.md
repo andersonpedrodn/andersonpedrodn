@@ -1,12 +1,13 @@
 ## Sobre mim
 
 🔭 Desenvolvedor web no **TRE-RN** e estudante de **Bacharelado em Tecnologia da Informação** na UFRN.
-Tenho grande interesse em soluções tecnológicas voltadas para a área da saúde, explorando **interfaces cérebro-máquina**, **IoT** e **sistemas inteligentes**.
+Trabalho na interseção entre **desenvolvimento, infraestrutura e IA**, com interesse em **cibersegurança** e em **integrar soluções de IA** a sistemas reais. Também me interesso por tecnologia aplicada à saúde (**interfaces cérebro-máquina**, **IoT**).
 
-### 💼 Atuação
+### 🎯 Áreas de foco
 
-- Desenvolvimento front-end e web no TRE-RN
-- Background em infraestrutura, DevOps e desenvolvimento
+- **Integração de soluções com IA:** chatbots, RAG e agentes com LangChain, modelos locais (Ollama) e em nuvem (Vertex AI)
+- **Cibersegurança:** segurança de redes e de aplicações web
+- **Infraestrutura e DevOps:** Docker, GCP, migração e hospedagem de aplicações
 
 ### 🎓 Formação
 
@@ -14,17 +15,16 @@ Tenho grande interesse em soluções tecnológicas voltadas para a área da saú
 - Tecnólogo em Análise e Desenvolvimento de Sistemas - Universidade Estácio
 - Técnico em Informática para Internet - IMD/UFRN
 - Bacharel em Psicologia (ênfase em Neuropsicologia) - Universidade Potiguar
-- Engenharia de Software - UniAmérica
 
 ### 🌱 Estudando
 
-- Desenvolvimento web com **Angular** e **Java**
-- Fundamentos de **Sistemas Embarcados** em **C**
-- Conceitos de **Machine Learning** e **Computação Cognitiva**
+- Segurança de redes e de aplicações web
+- IA aplicada: RAG, agentes e algoritmos de busca/otimização
+- Arquitetura de soluções (meu caminho de longo prazo é Solutions Architect)
 
 ### 💬 Objetivo
 
-Colaborar em projetos que unam **tecnologia e saúde**, especialmente voltados para monitoramento, acessibilidade e interfaces inovadoras que melhorem a qualidade de vida das pessoas.
+Colaborar em projetos que unam **IA, segurança e infraestrutura**, e também **tecnologia e saúde**, com foco em acessibilidade e interfaces inovadoras.
 
 ### ⚡ Curiosidade
 
@@ -37,6 +37,8 @@ Colaborar em projetos que unam **tecnologia e saúde**, especialmente voltados p
   <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angular logo" />
   <img width="12" />
@@ -58,7 +60,15 @@ Colaborar em projetos que unam **tecnologia e saúde**, especialmente voltados p
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" height="40" alt="gimp logo" />
   <img width="12" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="docker logo" />
+  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=gcp" height="40" alt="gcp logo" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="linux logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/langchain" height="40" alt="langchain logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/ollama" height="40" alt="ollama logo" />
 </div>
 
 ## Status
