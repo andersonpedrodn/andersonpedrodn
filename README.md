@@ -108,12 +108,10 @@ meta_longo_prazo: "Solutions Architect"
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
-## 📊 Atividade no GitHub
+## 📊 Atividade & Métricas
 
 <div align="center">
-  <img src="./github-metrics.svg" alt="Métricas do GitHub" width="100%" />
-  <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=andersonpedrodn&theme=github-compact&hide_border=true&area=true" alt="Gráfico de Atividade" width="100%" />
+  <img src="./github-metrics.svg" alt="Métricas do GitHub" width="95%" />
 </div>
 
 
