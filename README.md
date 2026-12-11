@@ -108,11 +108,18 @@ meta_longo_prazo: "Solutions Architect"
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
-## 📊 Atividade & Métricas
+## 📊 Atividade no GitHub
 
-<div align="center">
-  <img src="./github-metrics.svg" alt="Métricas do GitHub" width="95%" />
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="55%">
+      <img src="./github-metrics.svg" alt="Métricas do GitHub" width="100%" />
+    </td>
+    <td align="center" width="45%">
+      <img src="https://streak-stats.demolab.com?user=andersonpedrodn&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" />
+    </td>
+  </tr>
+</table>
 
 
 ## ⚡ Curiosidade
