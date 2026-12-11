@@ -7,7 +7,7 @@
 <br>
 
 ![UFRN](https://img.shields.io/badge/UFRN-BTI-0A66C2?style=for-the-badge)
-![Estácio](https://img.shields.io/badge/Estácio-AnáliseDesenvolvimentoSistemas-E4002B?style=for-the-badge)
+![Estácio](https://img.shields.io/badge/Estácio-Análise-e-Desenvolvimento-de-Sistemas-E4002B?style=for-the-badge)
 ![Natal](https://img.shields.io/badge/Natal-RN-2EA043?style=for-the-badge)
 
 </div>
