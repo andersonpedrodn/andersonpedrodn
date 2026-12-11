@@ -124,7 +124,8 @@ meta_longo_prazo: "Solutions Architect"
 
 ## ⚡ Curiosidade
 
-Minha formação em Psicologia, com ênfase em Neuropsicologia, me permite unir comportamento humano e tecnologia. Sou apaixonado por neurociência e tecnologia.
+> 💡 *Antes de debugar código, eu estudava como o cérebro humano processa informação.*  
+> Minha formação em **Psicologia** (com ênfase em Neuropsicologia) influencia diretamente a forma como projeto interfaces, acessibilidade e agentes de IA — sempre buscando o ponto de encontro entre **cognição humana** e **arquitetura de sistemas**.
 
 ## 📫 Contato
 <div align="center">
