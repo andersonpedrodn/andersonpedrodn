@@ -112,6 +112,8 @@ meta_longo_prazo: "Solutions Architect"
 
 <div align="center">
   <img src="./github-metrics.svg" alt="Métricas do GitHub" width="100%" />
+  <br><br>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=andersonpedrodn&theme=github-compact&hide_border=true&area=true" alt="Gráfico de Atividade" width="100%" />
 </div>
 
 
