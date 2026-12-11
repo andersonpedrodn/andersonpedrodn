@@ -6,11 +6,11 @@
 
 <br>
 
-![UFRN](https://img.shields.io/badge/UFRN-Tecnologia_da_Informação-0A66C2?style=for-the-badge)
-![Estácio](https://img.shields.io/badge/Estácio-Analista_de_Sistemas-E4002B?style=for-the-badge)
+![UFRN](https://img.shields.io/badge/UFRN-Tecnologia_da_Informação-D32F2F?style=for-the-badge)
+![Estácio](https://img.shields.io/badge/Estácio-Analista_de_Sistemas-B4E0C4?style=for-the-badge)
 ![IMD/UFRN](https://img.shields.io/badge/IMD%2FUFRN-Info_Web-E65100?style=for-the-badge)
 
-![UnP](https://img.shields.io/badge/UnP-Psicólogo-6F42C1?style=for-the-badge)
+![UnP](https://img.shields.io/badge/UnP-Psicólogo-F57C00?style=for-the-badge)
 ![Natal](https://img.shields.io/badge/Natal-RN-2EA043?style=for-the-badge)
 
 </div>
