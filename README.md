@@ -6,8 +6,8 @@
 
 <br>
 
-![UFRN](https://img.shields.io/badge/UFRN-Tecnologia_Informação-0A66C2?style=for-the-badge)
-![Estácio](https://img.shields.io/badge/Estácio-AnáliseDesenvolvimentoSistemas-E4002B?style=for-the-badge)
+![UFRN](https://img.shields.io/badge/UFRN-Tecnologia_da_Informação-0A66C2?style=for-the-badge)
+![Estácio](https://img.shields.io/badge/Estácio-Análise_e_Desenvolvimento_de_Sistemas-E4002B?style=for-the-badge)
 ![Natal](https://img.shields.io/badge/Natal-RN-2EA043?style=for-the-badge)
 
 </div>
