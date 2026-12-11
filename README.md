@@ -57,10 +57,11 @@ Hoje atuo na interseção entre **desenvolvimento, infraestrutura e IA**, explor
 
 ## 🎓 Formação
 
-- 🎓 **Bacharelado em Tecnologia da Informação (BTI)** · IMD/UFRN · *cursando*
-- 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas** · Universidade Estácio
-- 🎓 **Técnico em Informática para Internet** · IMD/UFRN
-- 🎓 **Bacharel em Psicologia** (ênfase em Neuropsicologia) · Universidade Potiguar
+```text
+├── 🟡 [Cursando]  Bacharelado em Tecnologia da Informação (BTI) — IMD/UFRN
+├── 🟢 [Concluído] Tecnólogo em Análise e Desenvolvimento de Sistemas — Estácio
+├── 🟢 [Concluído] Técnico em Informática para Internet — IMD/UFRN
+└── 🟢 [Concluído] Bacharelado em Psicologia (Ênfase em Neuropsicologia) — UnP
 
 ## 🌱 Estudando
 
