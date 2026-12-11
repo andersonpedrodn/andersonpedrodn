@@ -63,6 +63,8 @@ Hoje atuo na interseção entre **desenvolvimento, infraestrutura e IA**, explor
 ├── 🟢 [Concluído] Técnico em Informática para Internet — IMD/UFRN
 └── 🟢 [Concluído] Bacharelado em Psicologia (Ênfase em Neuropsicologia) — UnP
 
+```
+
 ## 🌱 Estudando
 
 - Segurança de redes e de aplicações web
