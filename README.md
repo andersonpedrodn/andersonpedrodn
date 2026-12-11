@@ -6,7 +6,7 @@
 
 <br>
 
-![UFRN](https://img.shields.io/badge/UFRN-Tecnologia_da_Informação-D32F2F?style=for-the-badge)
+![UFRN](https://img.shields.io/badge/IMD%2FUFRN-Tecnologia_da_Informação-D32F2F?style=for-the-badge)
 ![Estácio](https://img.shields.io/badge/Estácio-Analista_de_Sistemas-B4E0C4?style=for-the-badge)
 ![IMD/UFRN](https://img.shields.io/badge/IMD%2FUFRN-Tec_Info_Web-6F42C1?style=for-the-badge)
 
