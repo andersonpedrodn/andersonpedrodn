@@ -31,12 +31,29 @@ Hoje atuo na interseção entre **desenvolvimento, infraestrutura e IA**, explor
 
 ## 🎯 Áreas de foco
 
-| | Foco | O que envolve |
-|---|---|---|
-| 🤖 | **Integração de soluções com IA** | Chatbots, RAG e agentes com LangChain; modelos locais (Ollama) e em nuvem (Vertex AI) |
-| 🔐 | **Cibersegurança** | Segurança de redes e de aplicações web |
-| ☁️ | **Infraestrutura e DevOps** | Docker, GCP, migração e hospedagem de aplicações |
-| 🧠 | **Tecnologia e saúde** | Acessibilidade, monitoramento e interfaces inovadoras |
+<details open>
+  <summary><b>🤖 Integração de Soluções com IA</b></summary>
+  <br>
+  Construção de chatbots, sistemas <b>RAG</b> e agentes com <b>LangChain</b>, operando tanto modelos locais (<b>Ollama</b>) quanto em nuvem (<b>Vertex AI</b>).
+</details>
+
+<details>
+  <summary><b>🔐 Cibersegurança</b></summary>
+  <br>
+  Análise de vulnerabilidades, segurança de redes e blindagem de aplicações web.
+</details>
+
+<details>
+  <summary><b>☁️ Infraestrutura, Cloud & DevOps</b></summary>
+  <br>
+  Ambientes conteinerizados com <b>Docker</b>, migração de sistemas legados e hospedagem em <b>GCP</b>.
+</details>
+
+<details>
+  <summary><b>🧠 Tecnologia, Acessibilidade & Saúde</b></summary>
+  <br>
+  Aplicação de princípios cognitivos e acessibilidade web (<b>WCAG</b>), além de prototipação com <b>IoT</b> e <b>interfaces cérebro-máquina</b>.
+</details>
 
 ## 🎓 Formação
 
