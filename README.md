@@ -8,12 +8,10 @@
 
 ![UFRN](https://img.shields.io/badge/UFRN-Tecnologia_da_Informação-D32F2F?style=for-the-badge)
 ![Estácio](https://img.shields.io/badge/Estácio-Analista_de_Sistemas-B4E0C4?style=for-the-badge)
-![IMD/UFRN](https://img.shields.io/badge/IMD%2FUFRN-Info_Web-E65100?style=for-the-badge)
+![IMD/UFRN](https://img.shields.io/badge/IMD%2FUFRN-Tec_Info_Web-6F42C1?style=for-the-badge)
 
 ![UnP](https://img.shields.io/badge/UnP-Psicólogo-F57C00?style=for-the-badge)
 ![Natal](https://img.shields.io/badge/Natal-RN-2EA043?style=for-the-badge)
-
-</div>
 
 </div>
 
@@ -25,9 +23,9 @@
 
 ## 👋 Sobre mim
 
-🔭 Desenvolvedor web no **TRE-RN** e estudante de **Bacharelado em Tecnologia da Informação** na UFRN.
+🔭 **Analista e Desenvolvedor de Sistemas** e **Técnico em Informática para Internet**, atuando como desenvolvedor web no **TRE-RN** e graduando em **Bacharelado em Tecnologia da Informação** na UFRN.
 
-Trabalho na interseção entre **desenvolvimento, infraestrutura e IA**, com interesse em **cibersegurança** e em **integrar soluções de IA** a sistemas reais. Também me interesso por tecnologia aplicada à saúde (**interfaces cérebro-máquina** e **IoT**).
+🧠 Também sou **Psicólogo** (com ênfase em Neuropsicologia), o que me permite unir comportamento humano, usabilidade e engenharia de software. Trabalho na interseção entre **desenvolvimento, infraestrutura e IA**, com interesse em **cibersegurança**, **interfaces cérebro-máquina** e **IoT**.
 
 ## 🎯 Áreas de foco
 
@@ -90,8 +88,6 @@ Minha formação em Psicologia, com ênfase em Neuropsicologia, me permite unir 
 <a href="https://www.linkedin.com/in/andersonpedrodn-programador/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:andersonpedrodn@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <a href="https://www.instagram.com/andersonpedrodn"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-
-
 
 <br>
 
