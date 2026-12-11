@@ -78,6 +78,9 @@ Minha formação em Psicologia, com ênfase em Neuropsicologia, me permite unir 
 
 ## 📫 Contato
 
+<a href="https://www.linkedin.com/in/andersonpedrodn-programador/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:andersonpedrodn@gmail.com"><img src="https://img.shields.io/badge/E--mail-30363D?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="https://www.instagram.com/andersonpedrodn"><img src="https://img.shields.io/badge/Instagram-30363D?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <div align="center">
 
 <br>
