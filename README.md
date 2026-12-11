@@ -17,7 +17,6 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/andersonpedrodn/andersonpedrodn/output/github-snake.svg" />
   <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/andersonpedrodn/andersonpedrodn/output/github-snake.svg" />
 </picture>
----
 
 ## 👋 Sobre mim
 
@@ -90,8 +89,5 @@ Minha formação em Psicologia, com ênfase em Neuropsicologia, me permite unir 
 
 
 <br>
-
-
-
 
 </div>
