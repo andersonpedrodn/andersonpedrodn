@@ -7,7 +7,7 @@
 <br>
 
 ![UFRN](https://img.shields.io/badge/UFRN-BTI-0A66C2?style=for-the-badge)
-![Estácio](https://img.shields.io/badge/Estácio-ADS-E4002B?style=for-the-badge)
+![Estácio](https://img.shields.io/badge/Estácio-AnáliseDesenvolvimentoSistemas-E4002B?style=for-the-badge)
 ![Natal](https://img.shields.io/badge/Natal-RN-2EA043?style=for-the-badge)
 
 </div>
@@ -81,11 +81,11 @@ Trabalho na interseção entre **desenvolvimento, infraestrutura e IA**, com int
 Minha formação em Psicologia, com ênfase em Neuropsicologia, me permite unir comportamento humano e tecnologia. Sou apaixonado por neurociência e tecnologia.
 
 ## 📫 Contato
-
+<div align="center">
 <a href="https://www.linkedin.com/in/andersonpedrodn-programador/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:andersonpedrodn@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <a href="https://www.instagram.com/andersonpedrodn"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<div align="center">
+
 
 
 <br>
