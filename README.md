@@ -66,11 +66,17 @@ Hoje atuo na interseção entre **desenvolvimento, infraestrutura e IA**, explor
 
 ```
 
-## 🌱 Estudando
+## 🌱 Estudando & Roadmap
 
-- Segurança de redes e de aplicações web
-- IA aplicada: RAG, agentes e algoritmos de busca/otimização
-- Arquitetura de soluções (meu caminho de longo prazo é **Solutions Architect**)
+```yaml
+foco_atual:
+  - Seguranca: Redes e aplicacoes web
+  - IA_Aplicada: RAG, agentes e algoritmos de busca/otimizacao
+  - Arquitetura: Design de sistemas e cloud
+
+meta_longo_prazo: "Solutions Architect"
+
+```
 
 ## 🛠️ Tecnologias
 
