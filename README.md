@@ -2,13 +2,18 @@
 
 # Andi
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Desenvolvedor+Web+%40+TRE-RN;IA+aplicada+%2B+Ciberseguran%C3%A7a;Infraestrutura+%26+DevOps;Rumo+a+Solutions+Architect" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Desenvolvedor+Web+%40+TRE-RN;Analista+de+Sistemas;IA+aplicada+%2B+Ciberseguran%C3%A7a;Psicologia+%26+Tecnologia;Rumo+a+Solutions+Architect" alt="Typing SVG" />
 
 <br>
 
 ![UFRN](https://img.shields.io/badge/UFRN-Tecnologia_da_Informação-0A66C2?style=for-the-badge)
-![Estácio](https://img.shields.io/badge/Estácio-Análise_e_Desenvolvimento_de_Sistemas-E4002B?style=for-the-badge)
+![Estácio](https://img.shields.io/badge/Estácio-Analista_de_Sistemas-E4002B?style=for-the-badge)
+![IMD/UFRN](https://img.shields.io/badge/IMD%2FUFRN-Técnico_em_Informática-005A9C?style=for-the-badge)
+
+![UnP](https://img.shields.io/badge/UnP-Psicólogo-6F42C1?style=for-the-badge)
 ![Natal](https://img.shields.io/badge/Natal-RN-2EA043?style=for-the-badge)
+
+</div>
 
 </div>
 
