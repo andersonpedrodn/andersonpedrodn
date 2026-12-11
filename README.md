@@ -68,7 +68,9 @@ Trabalho na interseção entre **desenvolvimento, infraestrutura e IA**, com int
 ## 📊 Atividade no GitHub
 
 <div align="center">
-  <img src="./github-metrics.svg" alt="Métricas do GitHub" width="100%" />
+  <img src="./github-isocalendar.svg" alt="Calendário de contribuições" width="100%" />
+  <br><br>
+  <img src="./github-languages.svg" alt="Linguagens mais usadas" width="100%" />
 </div>
 
 ## ⚡ Curiosidade
