@@ -80,26 +80,33 @@ meta_longo_prazo: "Solutions Architect"
 
 ## 🛠️ Tecnologias
 
-<div align="center">
+**Linguagens**  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Linguagens**<br>
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,html,css&theme=dark" alt="linguagens" />
+**Front-end & Design**  
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-**Front-end**<br>
-<img src="https://skillicons.dev/icons?i=angular,bootstrap,figma&theme=dark" alt="front-end" />
+**Back-end & Dados**  
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Back-end e dados**<br>
-<img src="https://skillicons.dev/icons?i=spring,postgres&theme=dark" alt="back-end e dados" />
+**Cloud, Infra & DevOps**  
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-**Cloud, infra e DevOps**<br>
-<img src="https://skillicons.dev/icons?i=gcp,docker,linux,git,github&theme=dark" alt="cloud e devops" />
-
-**IA**<br>
-<img src="https://cdn.simpleicons.org/langchain/white" height="48" alt="langchain" />
-&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/ollama/white" height="48" alt="ollama" />
-
-</div>
+**IA & Orquestração**  
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
 ## 📊 Atividade no GitHub
 
