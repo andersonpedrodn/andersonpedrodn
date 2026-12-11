@@ -12,6 +12,11 @@
 
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andersonpedrodn/andersonpedrodn/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/andersonpedrodn/andersonpedrodn/output/github-snake.svg" />
+  <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/andersonpedrodn/andersonpedrodn/output/github-snake.svg" />
+</picture>
 ---
 
 ## 👋 Sobre mim
@@ -78,21 +83,15 @@ Minha formação em Psicologia, com ênfase em Neuropsicologia, me permite unir 
 
 ## 📫 Contato
 
-<a href="https://www.linkedin.com/in/andersonpedrodn-programador/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:andersonpedrodn@gmail.com"><img src="https://img.shields.io/badge/E--mail-30363D?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://www.instagram.com/andersonpedrodn"><img src="https://img.shields.io/badge/Instagram-30363D?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<div align="center">
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andersonpedrodn/andersonpedrodn/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/andersonpedrodn/andersonpedrodn/output/github-snake.svg" />
-  <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/andersonpedrodn/andersonpedrodn/output/github-snake.svg" />
-</picture>
-
 <a href="https://www.linkedin.com/in/andersonpedrodn-programador/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:andersonpedrodn@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <a href="https://www.instagram.com/andersonpedrodn"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<div align="center">
+
+
+<br>
+
+
+
 
 </div>
