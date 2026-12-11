@@ -1,6 +1,6 @@
 <div align="center">
 
-# Anderson Pedro do Nascimento
+# Andi
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Desenvolvedor+Web+%40+TRE-RN;IA+aplicada+%2B+Ciberseguran%C3%A7a;Infraestrutura+%26+DevOps;Rumo+a+Solutions+Architect" alt="Typing SVG" />
 
